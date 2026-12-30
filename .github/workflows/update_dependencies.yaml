@@ -50,8 +50,7 @@ jobs:
       - name: update node version
         env:
           LATEST: ${{ needs.preparation.outputs.latest_node_version }}
-        run: |
-          echo ${LATEST} > .node-version
+        run: echo ${LATEST} > .node-version
       - uses: actions/setup-node@cdca7365b2dadb8aad0a33bc7601856ffabcc48e # v4.3.0
         with:
           cache: npm
